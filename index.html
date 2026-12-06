@@ -203,7 +203,7 @@ dialog#dt::backdrop{background:rgba(0,0,0,.45)}
   <div class="kicker">생산모 · 생산직에 대한 모든 것</div>
   <h1>대기업 생산직 채용 달력</h1>
   <a class="hdr-yt" href="https://www.youtube.com/@saengsanmo" target="_blank" rel="noopener noreferrer">▶ 유튜브 채널 구독하고 새 영상 받기</a>
-  <div class="asof"><span>마지막 확인</span><b class="num">2026.12.04</b><span>· 공고는 회사 사정으로 바뀌거나 연장될 수 있어요</span></div>
+  <div class="asof"><span>마지막 확인</span><b class="num">2026.12.07</b><span>· 공고는 회사 사정으로 바뀌거나 연장될 수 있어요</span></div>
   <div class="stats" id="stats"></div>
 </header>
 
@@ -282,7 +282,7 @@ dialog#dt::backdrop{background:rgba(0,0,0,.45)}
 <script>
 (function(){
   "use strict";
-  /* ---------- data (확인일 2026-12-04) ---------- */
+  /* ---------- data (확인일 2026-12-07) ---------- */
   var EVENTS=[
     {co:"포스코",t:"생산기술직 인턴 (상반기)",s:null,e:"2026-03-11"},
     {co:"SK하이닉스",t:"전임직(생산직) 메인트·오퍼레이터 (4월)",s:"2026-04-13",e:"2026-04-22"},
@@ -452,7 +452,7 @@ dialog#dt::backdrop{background:rgba(0,0,0,.45)}
     {co:"유피켐",cat:"정유·화학·소재",recent:"경기 평택 생산직 12/09 마감",who:"고졸 이상",pattern:"",next:"",check:true,extra:"주간 근무 공고로 정리돼 있어요. 접수 마감일은 공개된 채용 정보를 바탕으로 정리했어요. 직무·자격은 지원 전에 공식 공고에서 꼭 확인하세요."}
   ];
   COMPANIES.forEach(function(c){c.cat=CHAP_OF[c.co]||c.cat;});
-  var NODATA="현대모비스, 두산에너빌리티, HD현대오일뱅크, HL만도, 한국항공우주, CJ제일제당, 삼성바이오로직스는 이번에 고졸 지원이 가능한 생산직 공고를 찾지 못했고 하반기 대졸 신입 공고 위주였어요. 한화에어로스페이스 항공사업부 전문직(11/6~11/19)은 공고에 대졸 이상으로 표기돼 있었어요. 금호타이어, 넥센타이어, 한화솔루션, E1은 아직 확인하지 못했어요. 다른 정리 자료에 있던 파미셀 케미칼, 솔머티리얼즈, 서진산업, 아세아제지 등 작은 회사는 이름이 덜 알려져 이번엔 뺐어요.";
+  var NODATA="현대모비스(12월 서비스부품BU 전문대졸 관리직 신입 12/3~12/8은 시설관리·물류·영업 업무라 생산직이 아니어서 제외, 전장BU 현장직 공고는 현재 없음), 두산에너빌리티, HD현대오일뱅크, HL만도, 한국항공우주, CJ제일제당, 삼성바이오로직스는 이번에 고졸 지원이 가능한 생산직 공고를 찾지 못했고 하반기 대졸 신입 공고 위주였어요. 한화에어로스페이스 항공사업부 전문직(11/6~11/19)은 공고에 대졸 이상으로 표기돼 있었어요. 금호타이어, 넥센타이어, 한화솔루션, E1은 아직 확인하지 못했어요. 다른 정리 자료에 있던 파미셀 케미칼, 솔머티리얼즈, 서진산업, 아세아제지 등 작은 회사는 이름이 덜 알려져 이번엔 뺐어요.";
 
   /* ---------- helpers ---------- */
   function todayKST(){return new Intl.DateTimeFormat("en-CA",{timeZone:"Asia/Seoul"}).format(new Date());}
